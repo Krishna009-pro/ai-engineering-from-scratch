@@ -39,7 +39,13 @@ Follow the complete end-to-end curriculum from basic to advanced concepts.
 | Date | Lesson | Quiz | Note |
 |------|--------|------|------|
 | 2026-08-22 | 00-setup-and-tooling/01-dev-environment | 2/3 | Missed GPU check method (torch.cuda.is_available) |
+| 2026-09-07 | 00-setup-and-tooling/02-git-and-collaboration | 3/3 | Forked repo, my-progress branch, .gitignore for model weights |
+| 2026-09-07 | 00-setup-and-tooling/03-gpu-setup-and-cloud | 3/3 | RTX 3050 GPU inspection & CUDA driver verification |
+| 2026-09-07 | 00-setup-and-tooling/04-apis-and-keys | 3/3 | API key security and environment variables |
+| 2026-09-07 | 00-setup-and-tooling/05-jupyter-notebooks | 3/3 | Jupyter environment setup and interactive kernels |
+| 2026-09-07 | 00-setup-and-tooling/06-python-environments | 3/3 | Ran env_setup.sh, pyproject.toml, verified venv isolation |
+| 2026-09-07 | 00-setup-and-tooling/07-docker-for-ai | 3/3 | Containers for AI workloads and reproducible builds |
 
 ## Review queue
-- 00-setup-and-tooling/01-dev-environment: PyTorch GPU access verification syntax
+- None currently
 
